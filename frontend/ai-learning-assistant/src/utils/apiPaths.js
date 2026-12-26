@@ -1,4 +1,4 @@
-export const BASE_URL = "http://localhost:8000";
+export const BASE_URL = "https://full-stack-backend-2-dt55.onrender.com";
 
 export const API_PATHS = {
     AUTH: {

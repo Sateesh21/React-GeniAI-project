@@ -29,7 +29,7 @@ export const uploadDocument = async (req, res, next) => {
         }
 
         // Construct base Urls
-        const baseUrl = `http://localhost:${process.env.PORT || 8000}`;
+        const baseUrl = `https://full-stack-backend-3-aacx.onrender.com || http://localhost:${process.env.PORT || 8000}`;
         const fileUrl = `${baseUrl}/uploads/documents/${req.file.filename}`;
 
         //Create document reload

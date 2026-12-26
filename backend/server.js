@@ -50,6 +50,13 @@ app.use('/api/progress', progressRoutes);
 app.use(errorHandler);
 //404 handlers
 
+app.get("/", (req, res) => {
+    res.status(200).json({
+        success: true,
+        message: "Backend API is running successfully 🚀"
+    });
+});
+
 app.use((req, res) => {
     res.status(404).json({
         success: false,
@@ -59,7 +66,7 @@ app.use((req, res) => {
 });
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, "0.0.0.0", () => {
+app.listen(PORT, "https://full-stack-backend-2-dt55.onrender.com", () => {
   console.log(`Server running on port ${PORT}`);
 });
 
